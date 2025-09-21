@@ -1,0 +1,7 @@
+-- select *from employees;
+-- insert into employees values(1,'vineet','IT',60000,'ind'),(2,'ashutosh','HR',40000,'ind'),(3,'vikas','IT',45000,'ind'),(4,'ali','sales',40000,'ind'),(5,'john','IT',55000,'usa');
+-- select dept, count(*) from employees group by dept having count(*)>1;
+-- select dept , sum(salary) from employees group by dept having sum(salary)>100000;
+-- select dept , max(salary) from employees group by dept having sum(salary)>40000;
+-- select dept ,salary ,count(*) from employees group by dept,salary;
+-- select dept ,avg(salary) from employees where salary>35000 group by dept having avg(salary)>39999;
